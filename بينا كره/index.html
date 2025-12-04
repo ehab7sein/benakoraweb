@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="shortcut icon" href="bena_kora_icon.png" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#00ff88">
+  <meta name="language" content="ar">
+  
+  <!-- SEO Meta Tags -->
+  <title>بينا كُرة – تطبيق حجز الملاعب الرياضية بسهولة</title>
+  <meta name="description" content="تطبيق بينا كُرة لحجز الملاعب الرياضية بسهولة وسرعة. إدارة حجوزاتك، تنبيهات فورية، واجهة بسيطة. حمّل الآن!">
+  <meta name="keywords" content="حجز ملاعب، تطبيق رياضي، حجز ملعب كرة، تطبيق الرياضة، إدارة حجوزات، ملاعب رياضية,benakora,بينا كوره,bena kora">
+  <meta name="author" content="بينا كُرة">
+  <meta name="copyright" content="2025 بينا كُرة - جميع الحقوق محفوظة">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  
+  <!-- Open Graph Tags (Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://benakora.netlify.app/">
+  <meta property="og:title" content="بينا كُرة – تطبيق حجز الملاعب الرياضية">
+  <meta property="og:description" content="احجز ملعبك بسهولة، أدر حجوزاتك، واستمتع بتجربة لعب سلسة مع تنبيهات فورية">
+  <meta property="og:image" content="https://benakora.netlify.app/bena_kora_icon.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:site_name" content="بينا كُرة">
+  
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="بينا كُرة – تطبيق حجز الملاعب">
+  <meta name="twitter:description" content="احجز ملعبك بسهولة مع تطبيق بينا كُرة. إدارة حجوزات وتنبيهات فورية">
+  <meta name="twitter:image" content="https://benakora.netlify.app/bena_kora_icon.png">
+  <meta name="twitter:creator" content="@benakora">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://benakora.netlify.app/">
+  
+  <!-- Additional Meta Tags -->
+  <meta name="application-name" content="بينا كُرة">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="بينا كُرة">
+  <meta name="msapplication-TileColor" content="#00ff88">
+  <meta name="msapplication-config" content="/browserconfig.xml">
+  
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "بينا كُرة",
+    "description": "تطبيق لحجز الملاعب الرياضية بسهولة وإدارة الحجوزات",
+    "url": "https://benakora.com",
+    "image": "https://benakora.com/bena_kora_icon.png",
+    "operatingSystem": "Android",
+    "applicationCategory": "SportsApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "SAR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "ratingCount": "150"
+    }
+  }
+  </script>
+  
+  <!-- Sitemap and RSS -->
+  <link rel="sitemap" href="https://benakora.netlify.app/sitemap.xml">
+  
+  <!-- Preload Resources -->
+  <link rel="preload" as="image" href="bena_kora_icon.png">
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --dark-bg: #0a0a0a;
+      --darker-bg: #111111;
+      --neon-green: #00ff88;
+      --neon-green-glow: 0 0 20px #00ff88, 0 0 40px #00ff88;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--dark-bg);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      overflow-x: hidden;
+    }
+    
+    /* Navbar Styles */
+    .navbar {
+      background: linear-gradient(135deg, rgba(17, 17, 17, 0.95), rgba(0, 20, 20, 0.95)) !important;
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid rgba(0, 255, 136, 0.3);
+      padding: 1rem 2rem !important;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 32px rgba(0, 255, 136, 0.1);
+    }
+    
+    .navbar.scrolled {
+      background: linear-gradient(135deg, rgba(17, 17, 17, 0.98), rgba(0, 20, 20, 0.98)) !important;
+      padding: 0.5rem 2rem !important;
+      box-shadow: 0 12px 40px rgba(0, 255, 136, 0.15);
+    }
+    
+    .navbar-brand {
+      font-weight: 900;
+      font-size: 1.5rem;
+      background: linear-gradient(90deg, #00ff88, #00cc6a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    .navbar-brand img {
+      width: 45px;
+      height: 45px;
+      filter: drop-shadow(0 0 10px rgba(0, 255, 136, 0.3));
+      transition: transform 0.3s ease;
+    }
+    
+    .navbar-brand:hover img {
+      transform: scale(1.1) rotate(5deg);
+    }
+    
+    .nav-link {
+      color: #ccc !important;
+      font-weight: 700;
+      margin: 0 0.5rem;
+      padding: 0.5rem 1rem !important;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    
+    .nav-link:hover, .nav-link.active {
+      color: var(--neon-green) !important;
+      background: rgba(0, 255, 136, 0.1);
+      transform: translateY(-2px);
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--neon-green);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%;
+    }
+    
+    .navbar-toggler {
+      border: 2px solid var(--neon-green) !important;
+      padding: 0.3rem 0.6rem;
+    }
+    
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%2300ff88' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    }
+    
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      
+      animation: fadeInDown 1s ease-out;
+    }
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 50% 50%, rgba(0, 255, 136, 0.1) 0%, transparent 70%);
+      z-index: 0;
+    }
+    
+    .app-icon {
+      margin: 40px;
+      width: 150px;
+      height: 150px;
+      margin-bottom: 2rem;
+      border-radius: 25px;
+      background: linear-gradient(135deg, #00ff88, #00cc6a);
+      box-shadow: var(--neon-green-glow);
+      position: relative;
+      z-index: 1;
+      animation: bounce 2s ease-in-out infinite;
+    }
+    
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 900;
+      margin: 0 0 1rem;
+      background: linear-gradient(90deg, #00ff88, #00cc6a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: slideInUp 1s ease-out 0.2s both;
+    }
+    
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 2rem;
+      color: #ccc;
+      animation: slideInUp 1s ease-out 0.4s both;
+    }
+    
+    .download-btn {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      background: linear-gradient(90deg, #00ff88, #00cc6a);
+      color: #000;
+      font-weight: 700;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: var(--neon-green-glow);
+      transition: all 0.3s ease;
+      z-index: 1;
+      animation: slideInUp 1s ease-out 0.6s both;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .download-btn:hover {
+      transform: scale(1.08) translateY(-3px);
+      box-shadow: 0 0 30px #00ff88, 0 0 50px #00ff88;
+      color: #000;
+      text-decoration: none;
+    }
+    
+    /* Section Animations */
+    section {
+      scroll-behavior: smooth;
+    }
+    
+    .features, .screenshots, .how-it-works {
+      padding: 4rem 2rem !important;
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 0;
+    }
+    
+    .features.animate-in, .screenshots.animate-in, .how-it-works.animate-in {
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 1;
+    }
+    
+    .features h2, .screenshots h2, .how-it-works h2 {
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: #fff;
+      animation: slideInDown 1s ease-out;
+    }
+    
+    .features > div > div, .screenshots > div > div, .how-it-works > div > div {
+      animation: scaleIn 0.8s ease-out forwards;
+      opacity: 0;
+    }
+    
+    /* Feature Cards */
+    .feature-card {
+      background: linear-gradient(135deg, #1a1a1a, #0d2d2d);
+      padding: 2rem;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 255, 136, 0.2);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.1);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+      border-color: rgba(0, 255, 136, 0.5);
+      box-shadow: 0 10px 40px rgba(0, 255, 136, 0.2);
+    }
+    
+    .feature-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 1rem;
+      background: linear-gradient(135deg, #00ff88, #00cc6a);
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.3);
+    }
+    
+    .feature-card:hover .feature-icon {
+      transform: scale(1.15) rotate(10deg);
+      box-shadow: 0 0 25px rgba(0, 255, 136, 0.5);
+    }
+    
+    .feature-icon svg {
+      color: #000;
+    }
+    
+    .feature-card h3 {
+      margin: 0 0 0.5rem;
+      color: #00ff88;
+      font-weight: 700;
+    }
+    
+    .feature-card p {
+      color: #ccc;
+      margin: 0;
+    }
+    
+    /* Screenshots */
+    .screenshot-container {
+      background: linear-gradient(135deg, #1a1a1a, #0d2d2d);
+      padding: 1rem;
+      border-radius: 25px;
+      border: 1px solid rgba(0, 255, 136, 0.2);
+      transition: all 0.3s ease;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.1);
+    }
+    
+    .screenshot-container:hover {
+      transform: scale(1.05);
+      border-color: rgba(0, 255, 136, 0.5);
+      box-shadow: 0 10px 40px rgba(0, 255, 136, 0.2);
+    }
+    
+    .screenshot-container img {
+      border-radius: 20px;
+      max-width: 100%;
+      display: block;
+    }
+    
+    /* How It Works */
+    .step-card {
+      text-align: center;
+      max-width: 300px;
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 0;
+    }
+    
+    .step-number {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 1rem;
+      background: linear-gradient(135deg, #00ff88, #00cc6a);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--neon-green-glow);
+      font-size: 2rem;
+      font-weight: 900;
+      color: #000;
+      transition: all 0.3s ease;
+    }
+    
+    .step-card:hover .step-number {
+      transform: scale(1.2) rotateZ(360deg);
+      box-shadow: 0 0 40px #00ff88, 0 0 60px #00ff88;
+    }
+    
+    .step-card h3 {
+      color: #00ff88;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+    
+    .step-card p {
+      color: #ccc;
+    }
+    
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #111111, #0a1515);
+      padding: 3rem 2rem 1rem;
+      border-top: 2px solid rgba(0, 255, 136, 0.3);
+      position: relative;
+      margin-top: 4rem;
+      animation: fadeInUp 1s ease-out;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      text-align: right;
+    }
+    
+    .footer-section h3 {
+      color: var(--neon-green);
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    
+    .footer-section p, .footer-section a {
+      color: #ccc;
+      text-decoration: none;
+      margin-bottom: 0.5rem;
+      display: block;
+      transition: all 0.3s ease;
+    }
+    
+    .footer-section a:hover {
+      color: var(--neon-green);
+      transform: translateX(-5px);
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      margin: 2rem 0;
+    }
+    
+    .social-links a {
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(0, 255, 136, 0.1);
+      border: 2px solid rgba(0, 255, 136, 0.3);
+      color: var(--neon-green);
+      transition: all 0.3s ease;
+      font-size: 1.3rem;
+    }
+    
+    .social-links a:hover {
+      background: rgba(0, 255, 136, 0.2);
+      border-color: var(--neon-green);
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #888;
+      font-size: 0.95rem;
+    }
+    
+    .copyright-text {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    
+    .copyright-text strong {
+      color: #00ff88;
+      font-weight: 700;
+    }
+    
+    /* Download Progress Bar */
+    .download-progress-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      backdrop-filter: blur(5px);
+      animation: fadeIn 0.3s ease;
+    }
+    
+    .download-progress-container.active {
+      display: flex;
+    }
+    
+    .progress-modal {
+      background: linear-gradient(135deg, #1a1a1a, #0d2d2d);
+      padding: 3rem;
+      border-radius: 20px;
+      border: 2px solid rgba(0, 255, 136, 0.3);
+      box-shadow: 0 0 40px rgba(0, 255, 136, 0.2);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      animation: scaleIn 0.4s ease;
+    }
+    
+    .progress-modal h3 {
+      color: var(--neon-green);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+    
+    .progress-modal p {
+      color: #ccc;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+    }
+    
+    .progress-bar-wrapper {
+      background: #0a0a0a;
+      border-radius: 10px;
+      height: 10px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(0, 255, 136, 0.2);
+    }
+    
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #00ff88, #00cc6a);
+      width: 0%;
+      transition: width 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
+    }
+    
+    .progress-text {
+      color: #00ff88;
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+    
+    .progress-status {
+      color: #ccc;
+      font-size: 0.9rem;
+      min-height: 20px;
+    }
+    
+    .loading-spinner {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(0, 255, 136, 0.2);
+      border-top-color: var(--neon-green);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin-left: 0.5rem;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .success-icon {
+      font-size: 3rem;
+      color: var(--neon-green);
+      margin-bottom: 1rem;
+      animation: bounce 0.6s ease;
+    }
+    
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes slideInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes scaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero p {
+        font-size: 1rem;
+      }
+      
+      .features h2, .screenshots h2, .how-it-works h2 {
+        font-size: 2rem;
+      }
+      
+      .navbar-brand {
+        font-size: 1.2rem;
+      }
+      
+      .nav-link {
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="bena_kora_icon.png" alt="Logo">
+        <span>بينا كُرة</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#features">المميزات</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#screenshots">شاشات التطبيق</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#how-it-works">كيف يعمل</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">تواصل معنا</a>
+          </li>
+          </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="app-icon">
+      <img src="bena_kora_icon.png" alt="بينا كُرة" style="width: 100%; height: 100%; object-fit: contain; border-radius: 25px;">
+    </div>
+    <h1>بينا كُرة</h1>
+    <p>احجز ملعبك بسهولة، ادير حجوزاتك، واستمتع بتجربة لعب سلسة مع تنبيهات فورية.</p>
+    <a href="#" class="download-btn">تحميل APK</a>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features text-center">
+    <h2>مميزات التطبيق</h2>
+    <div class="container">
+      <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <h3>سهولة حجز الملاعب</h3>
+            <p>اختر الملعب المناسب واحجزه ببضع نقرات بسيطة.</p>
+          </div>
+        </div>
+        <!-- Feature 2 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-edit"></i>
+            </div>
+            <h3>إدارة الحجوزات</h3>
+            <p>تعديل أو إلغاء الحجوزات بسهولة وفي أي وقت.</p>
+          </div>
+        </div>
+        <!-- Feature 3 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-bell"></i>
+            </div>
+            <h3>تنبيهات فورية</h3>
+            <p>استلم إشعارات لحجوزاتك ومواعيد المباريات.</p>
+          </div>
+        </div>
+        <!-- Feature 4 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>واجهة بسيطة</h3>
+            <p>تصميم سهل الاستخدام يناسب الجميع.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Section -->
+  <section id="screenshots" class="screenshots text-center">
+    <h2>شاشات التطبيق</h2>
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <!-- Mockup 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="screenshot-container">
+            <img src="ui1.png" alt="حجز ملعب">
+          </div>
+        </div>
+        <!-- Mockup 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="screenshot-container">
+            <img src="ui2.png" alt="إدارة الحجوزات">
+          </div>
+        </div>
+        <!-- Mockup 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="screenshot-container">
+            <img src="ui3.png" alt="التنبيهات">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-it-works text-center">
+    <h2>كيف يعمل؟</h2>
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <!-- Step 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="step-card">
+            <div class="step-number">١</div>
+            <h3>اختر الملعب</h3>
+            <p>تصفح الملاعب المتاحة واختر الأنسب لك وحسب موقعك.</p>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="step-card">
+            <div class="step-number">٢</div>
+            <h3>احجز الوقت</h3>
+            <p>حدد الوقت المناسب واحجز الملعب بدون تعقيدات.</p>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="step-card">
+            <div class="step-number">٣</div>
+            <h3>العب واستمتع</h3>
+            <p>احضر في الوقت المحدد واستمتع بمباراة رائعة مع أصدقائك!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Progress Modal -->
+  <div class="download-progress-container" id="progressModal">
+    <div class="progress-modal">
+      <div id="successIcon" class="success-icon" style="display: none;">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3 id="progressTitle">جاري التحميل...</h3>
+      <p id="progressDesc">يرجى الانتظار حتى يتم تحميل التطبيق</p>
+      
+      <div id="progressBarContainer">
+        <div class="progress-bar-wrapper">
+          <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+        <div class="progress-text">
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-status" id="progressStatus">
+          جاري التحضير... <span class="loading-spinner"></span>
+        </div>
+      </div>
+      
+      <div id="successMessage" style="display: none;">
+        <p style="color: #00ff88; font-weight: 700; margin-bottom: 1rem;">تم التحميل بنجاح! ✓</p>
+        <p style="color: #ccc; margin-bottom: 1.5rem;">جاري فتح ملف التطبيق...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>عن التطبيق</h3>
+          <p>تطبيق بينا كُرة يوفر لك أفضل تجربة لحجز الملاعب بسهولة وسرعة.</p>
+        </div>
+        <div class="footer-section">
+          <h3>الروابط السريعة</h3>
+          <a href="#">شروط الاستخدام</a>
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الدعم الفني</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد: info@benakora.com</p>
+          <p>الهاتف: +966 50 123 4567</p>
+        </div>
+      </div>
+      
+      <div class="social-links">
+        <a href="https://twitter.com" target="_blank" title="تويتر">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" title="إنستجرام">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" title="فيسبوك">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://tiktok.com" target="_blank" title="تيك توك">
+          <i class="fab fa-tiktok"></i>
+        </a>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; <strong>2025 بينا كُرة</strong> - جميع الحقوق محفوظة <strong>©</strong>
+        </p>
+        <p style="color: #666; font-size: 0.85rem;">تم تطوير هذا التطبيق بعناية لتوفير أفضل خدمة لك</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Animate sections on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+          
+          // Animate child elements with stagger
+          const children = entry.target.querySelectorAll('> div > div');
+          children.forEach((child, index) => {
+            setTimeout(() => {
+              child.style.animation = `scaleIn 0.8s ease-out forwards`;
+              child.style.opacity = '1';
+            }, index * 100);
+          });
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    // Observe sections
+    document.querySelectorAll('.features, .screenshots, .how-it-works').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Smooth scrolling and active nav
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+    });
+
+    // Update active nav link based on scroll
+    window.addEventListener('scroll', function() {
+      let current = '';
+      const sections = document.querySelectorAll('section');
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (scrollY >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').slice(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Download button with progress bar
+    const downloadBtn = document.querySelector('.download-btn');
+    const progressModal = document.getElementById('progressModal');
+    const progressBar = document.getElementById('progressBar');
+    const progressPercent = document.getElementById('progressPercent');
+    const progressStatus = document.getElementById('progressStatus');
+    const progressTitle = document.getElementById('progressTitle');
+    const progressDesc = document.getElementById('progressDesc');
+    const progressBarContainer = document.getElementById('progressBarContainer');
+    const successMessage = document.getElementById('successMessage');
+    const successIcon = document.getElementById('successIcon');
+
+    downloadBtn?.addEventListener('click', function(e) {
+      e.preventDefault();
+      
+      // Show progress modal
+      progressModal.classList.add('active');
+      
+      // Simulate download progress
+      let progress = 0;
+      const statusMessages = [
+        'جاري التحضير...',
+        'جاري تحميل البيانات...',
+        'جاري معالجة الملف...',
+        'جاري الانتهاء...',
+        'اكتمل التحميل!'
+      ];
+      
+      let messageIndex = 0;
+      const interval = setInterval(() => {
+        progress += Math.random() * 25;
+        
+        if (progress > 100) progress = 100;
+        
+        progressBar.style.width = progress + '%';
+        progressPercent.textContent = Math.round(progress) + '%';
+        
+        if (progress >= 100) {
+          clearInterval(interval);
+          
+          // Show success message
+          setTimeout(() => {
+            progressBarContainer.style.display = 'none';
+            successIcon.style.display = 'block';
+            progressTitle.textContent = 'تم التحميل بنجاح!';
+            progressDesc.textContent = 'التطبيق جاهز للتثبيت';
+            successMessage.style.display = 'block';
+            
+            // Trigger download
+            setTimeout(() => {
+              downloadAPK();
+              
+              // Close modal after 2 seconds
+              setTimeout(() => {
+                progressModal.classList.remove('active');
+                resetProgressModal();
+              }, 2000);
+            }, 1000);
+          }, 500);
+        } else {
+          if (progress > 25 && messageIndex === 0) {
+            messageIndex = 1;
+            progressStatus.innerHTML = statusMessages[messageIndex] + ' <span class="loading-spinner"></span>';
+          }
+          if (progress > 50 && messageIndex === 1) {
+            messageIndex = 2;
+            progressStatus.innerHTML = statusMessages[messageIndex] + ' <span class="loading-spinner"></span>';
+          }
+          if (progress > 75 && messageIndex === 2) {
+            messageIndex = 3;
+            progressStatus.innerHTML = statusMessages[messageIndex] + ' <span class="loading-spinner"></span>';
+          }
+        }
+      }, 200);
+    });
+    
+    function downloadAPK() {
+      // Create a link element
+      const link = document.createElement('a');
+      link.href = 'app-release.apk';
+      link.download = 'app-release.apk';
+      link.style.display = 'none';
+      
+      // Add to body, click, and remove
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+    
+    function resetProgressModal() {
+      progressBar.style.width = '0%';
+      progressPercent.textContent = '0%';
+      progressStatus.innerHTML = 'جاري التحضير... <span class="loading-spinner"></span>';
+      progressTitle.textContent = 'جاري التحميل...';
+      progressDesc.textContent = 'يرجى الانتظار حتى يتم تحميل التطبيق';
+      progressBarContainer.style.display = 'block';
+      successIcon.style.display = 'none';
+      successMessage.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
